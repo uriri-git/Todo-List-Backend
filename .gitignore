@@ -1,0 +1,19 @@
+# Segredos e configurações locais
+.env
+.venv/
+venv/
+venv_backup/
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor
+.vscode/
+.idea/
